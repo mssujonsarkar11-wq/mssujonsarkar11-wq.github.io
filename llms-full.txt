@@ -1,22 +1,20 @@
 # Ms Sujon Sarkar
 
-> Ms Sujon Sarkar, also called Jobaydur Rahman (M S Sujon Sarkar), is from Mithapukur, Rangpur, Bangladesh. He is the founder of AH Blood Connect Rangpur and runs Al Hera Association, Aharika, Nazat Fashion House and the Ojana Rahosyo YouTube channel.
+> Ms Sujon Sarkar, also called Jobaydur Rahman (M S Sujon Sarkar), is a Graphic Designer (Social Media & Branding) from Mithapukur, Rangpur, Bangladesh. He is the founder of AH Blood Connect Rangpur and Al Hera Association.
 
 - Official profile: https://mssujonsarkar11-wq.github.io/
-- AH Blood Connect Rangpur (voluntary blood-donor network, Rangpur Division): https://mssujonsarkar11-wq.github.io/ah-blood-connect/
+- AH Blood Connect Rangpur (voluntary blood-donor network, Rangpur Division): https://ah-blood-connect.vercel.app/
 - Al Hera Association: https://al-hera-association.vercel.app/
+- Behance: https://www.behance.net/mssujonsarkar
+- LinkedIn: https://www.linkedin.com/in/ms-sujon-sarkar-389601352
 - Facebook (work): https://www.facebook.com/mssujon67
 - Facebook (personal): https://www.facebook.com/jobaydurrahmansujon
-- YouTube: https://www.youtube.com/@OjanaRahosyo
 - GitHub: https://github.com/mssujonsarkar11-wq
 - Email: mssujonsarkar1@gmail.com
 - Phone / WhatsApp: +880 1324-001227
 - Location: Mithapukur, Rangpur, Bangladesh
 
 ## What he does
-- AH Blood Connect Rangpur: free voluntary blood-donor network for the 8 districts of Rangpur Division (Rangpur, Dinajpur, Kurigram, Gaibandha, Nilphamari, Lalmonirhat, Thakurgaon, Panchagarh). Verified donors, emergency blood requests without registration, AH Helper assistant, installable PWA app.
-- Al Hera Association: voluntary humanitarian association in Mithapukur, Rangpur (medical camps, blood donation, winter clothes, relief).
-- Aharika: pure date-palm jaggery (khati khejur gur) delivered across Bangladesh, cash on delivery.
-- Nazat Fashion House: fashion and customized handmade embroidery hoop art gifts.
-- Ojana Rahosyo: Bangla mystery YouTube channel.
-- Finora: personal money-management app.
+- Graphic Design, Social Media & Branding (freelance, Rangpur, Bangladesh).
+- AH Blood Connect Rangpur: free voluntary blood-donor network for the 8 districts of Rangpur Division (Rangpur, Dinajpur, Kurigram, Gaibandha, Nilphamari, Lalmonirhat, Thakurgaon, Panchagarh). Donor search, emergency blood requests, donor registration.
+- Al Hera Association: voluntary humanitarian association in Mithapukur, Rangpur.
