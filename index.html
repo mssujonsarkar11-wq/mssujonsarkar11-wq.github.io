@@ -137,9 +137,9 @@ dialog#lightbox p{color:var(--muted);margin:12px 0 18px}
 .step .picon{font-size:26px;margin-bottom:10px}
 .success{display:none;color:#9fd8a8;font-size:14.5px}
 .skill small{display:block;color:var(--muted);font-size:13px;font-weight:400;margin-top:3px}
-.lb-close{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#1c2b3a;color:var(--ivory);font-size:22px;line-height:1;cursor:pointer}
+.lb-close{position:absolute;top:12px;right:12px;min-width:44px;height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#1c2b3a;color:var(--ivory);font-size:15px;line-height:1;cursor:pointer}
 dialog#lightbox{position:relative}
-dialog#lightbox h3{padding-right:52px}
+dialog#lightbox h3{padding-right:118px}
 .copy-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
 .copy-row button,.copy-row a{padding:11px 18px;border-radius:999px;border:1px solid rgba(245,243,239,.35);background:none;color:var(--ivory);font:600 14px Inter;cursor:pointer;text-decoration:none}
 .copy-row button:hover,.copy-row a:hover{border-color:var(--gold);color:var(--gold2)}
@@ -189,7 +189,7 @@ dialog#lightbox h3{padding-right:52px}
 </section>
 
 <section id="about"><div class="wrap reveal">
-  <div class="sec-head"><p class="eyebrow">About Me</p><h2>Design with a purpose, not<br>just decoration.</h2></div>
+  <div class="sec-head"><p class="eyebrow">About Me</p><h2>Design with a purpose,<br>not just decoration.</h2></div>
   <div class="about-grid">
    <article class="card"><h3>Introduction</h3><p>I'm Ms Sujon Sarkar, a graphic designer working from Mithapukur, Rangpur. (Many people also know me as Jobaydur Rahman.)</p></article>
    <article class="card"><h3>Experience</h3><p>I design and manage social media content on an ongoing basis — posters, campaigns and short-form video — and built the complete digital presence of the two organisations below.</p></article>
@@ -274,7 +274,7 @@ dialog#lightbox h3{padding-right:52px}
    </article>
   </div>
 </div></section>
-<dialog id="lightbox" aria-labelledby="lbTitle" aria-describedby="lbDesc"><button class="lb-close" id="lbClose" type="button" aria-label="Close preview">&times;</button><h3 id="lbTitle"></h3><img id="lbImg" alt="" width="640" height="640" loading="lazy"><p id="lbDesc"></p><button class="btn btn-gold" id="lbClose2" type="button" style="border:0;cursor:pointer">Close</button></dialog>
+<dialog id="lightbox" aria-labelledby="lbTitle" aria-describedby="lbDesc"><button class="lb-close" id="lbClose" type="button" aria-label="Close preview">&times; Close</button><h3 id="lbTitle"></h3><img id="lbImg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='640'/%3E" alt="Portfolio preview" width="640" height="640" loading="lazy"><p id="lbDesc"></p></dialog>
 
 <section id="process"><div class="wrap reveal">
   <div class="sec-head"><p class="eyebrow">Work Process</p><h2>How I work</h2></div>
@@ -443,7 +443,6 @@ document.querySelectorAll('.gitem').forEach(g=>g.addEventListener('click',()=>{
 }));
 function closeLb(){if(lb.open)lb.close()}
 document.getElementById('lbClose').addEventListener('click',closeLb);
-document.getElementById('lbClose2').addEventListener('click',closeLb);
 lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
 lb.addEventListener('close',()=>{if(lbOpener)lbOpener.focus()});
 lb.addEventListener('keydown',e=>{
